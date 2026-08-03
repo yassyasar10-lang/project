@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 selection:bg-brand-500 selection:text-white;
+  }
+}
+
+/* Glassmorphism utility classes */
+.glass-card {
+  @apply bg-white/75 dark:bg-slate-900/75 backdrop-blur-md border border-slate-200/80 dark:border-slate-800/80 shadow-xl;
+}
+
+.glass-card-hover {
+  @apply hover:border-brand-500/40 hover:shadow-2xl hover:shadow-brand-500/10 transition-all duration-300;
+}
+
+.glass-nav {
+  @apply bg-white/80 dark:bg-slate-950/80 backdrop-blur-lg border-b border-slate-200/60 dark:border-slate-800/60;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-slate-100 dark:bg-slate-900;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 dark:bg-slate-700 rounded-full hover:bg-brand-500;
+}
+
+/* Leaflet Popup customization */
+.leaflet-popup-content-wrapper {
+  @apply bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 rounded-2xl shadow-xl border border-slate-200 dark:border-slate-800 p-0 overflow-hidden;
+}
+
+.leaflet-popup-tip {
+  @apply bg-white dark:bg-slate-900;
+}
+
+@keyframes gradient-shift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-gradient-shift {
+  background-size: 200% 200%;
+  animation: gradient-shift 6s ease infinite;
+}
+
+.premium-glow-btn {
+  @apply relative overflow-hidden transition-all duration-300;
+  box-shadow: 0 0 0 0px rgba(99, 102, 241, 0.4);
+}
+
+.premium-glow-btn:hover {
+  box-shadow: 0 0 25px 6px rgba(99, 102, 241, 0.4);
+}
+
+/* Custom Cinematic Effects Loaded */
+
+@keyframes shimmer-sweep {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+.animate-shimmer-sweep {
+  background: linear-gradient(90deg, #22d3ee, #6366f1, #38bdf8, #22d3ee);
+  background-size: 200% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: shimmer-sweep 5s linear infinite;
+}
+
+
